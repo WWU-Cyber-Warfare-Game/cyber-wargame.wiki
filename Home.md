@@ -18,7 +18,7 @@ Right now, the game is in a state where it can be played all the way though. How
 - Used for the network diagrams
 ### [GraphQL](https://graphql.org/learn/)
 - Used instead of REST API calls
-### CyberRange
+### [CyberRange](https://horizon.cyberrangepoulsbo.com/horizon/)
 - Used to deploy the application on the cloud
 - Requires: Cyber-range horizon access
 
