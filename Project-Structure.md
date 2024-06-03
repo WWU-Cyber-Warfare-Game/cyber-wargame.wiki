@@ -1,4 +1,4 @@
-# strapi
+# [strapi](../strapi)
 This is the backend of the app. It stores all of the game data and handles game logic like running actions. It runs on a headless CMS called Strapi and is programmed in TypeScript.
 
 # frontend
