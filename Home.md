@@ -1,10 +1,8 @@
-# Welcome to the cyber-wargame wiki!
+# Overview
+The Cyber Wargame is a real-time game where two teams face off with each other. Their goal is to infiltrate the other team's network and compromise all of their core network nodes. Each player has a different role that performs different actions. Currently the game has two win states. The first is if a team captures all of the team's core nodes. The second is if the clock runs down to 0. If this happens, whichever team has the most Victory Points wins. If they both have the same number of Victory Points, there is a tie.
 
-## Documentation
+# Current Project Status
+Right now, the game is in a state where it can be played all the way though. However, it is somewhat lacking in features and variety. Each team only has a few actions each. There is currently no way to gain Victory Points, making the second victory condition impossible. The code is also pretty messy and hard to follow at points, and there are many design choices that are not great in retrospect. Additionally, further balancing is needed.
 
-***
-
-#### **Cyber-Range deployment**
-> * Requirement: pisces-vpn and cyber-range horizon credentials.
-## FAQ
-
+# Further Features
+Features and improvements that are needed are located in the Issue tab in the repo, as well as in the Todo list in the project.
