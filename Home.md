@@ -2,7 +2,9 @@
 
 ## Documentation
 
-* **Cyber-Range deployment**
-* Requirement: pisces-vpn and cyber-range horizon credentials.
+***
+
+#### **Cyber-Range deployment**
+> * Requirement: pisces-vpn and cyber-range horizon credentials.
 ## FAQ
 
