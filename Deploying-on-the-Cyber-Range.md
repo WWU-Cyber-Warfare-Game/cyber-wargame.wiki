@@ -23,6 +23,7 @@ When connected to the cyber-range piscesVPN, use an RDP client, SSH client (PuTT
 
 # Deploying
 checklist:
+- Use the cyber-wargame-snap when creating an instance
 - Updated ENV files (strapi & frontend) with host, api keys
 - Installed dependencies (npm i)
 - ENV=PRODUCTION
