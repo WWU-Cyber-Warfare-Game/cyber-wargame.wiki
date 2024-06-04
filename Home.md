@@ -25,7 +25,7 @@ Right now, the game is in a state where it can be played all the way though. How
 # Further Features
 Features and improvements that are needed are located in the Issue tab in the repo, as well as in the Todo list in the project.
 
-# Points of contact
+# Contact
 If you have any questions, feel free to contact us.
 
 Aidan A: ![image](https://github.com/WWU-Cyber-Warfare-Game/cyber-wargame/assets/79548729/f590bab4-c43f-4c64-94bf-df8ff79bbeab)
