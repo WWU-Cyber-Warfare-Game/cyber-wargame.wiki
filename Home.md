@@ -5,7 +5,7 @@ The Cyber Wargame is a real-time game where two teams face off with each other. 
 Right now, the game is in a state where it can be played all the way though. However, it is somewhat lacking in features and variety. Each team only has a few actions each. There is currently no way to gain Victory Points, making the second victory condition impossible. The code is also pretty messy and hard to follow at points, and there are many design choices that are not great in retrospect. Additionally, further balancing is needed.
 
 # Technology
-### [Strapi.io](https://docs.strapi.io/)
+### [Strapi](https://docs.strapi.io/)
 - Backend headless-CMS
 - v4 is used for this project
 - SQlite is the attached database
