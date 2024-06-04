@@ -24,6 +24,9 @@ A network node.
 ## Edge
 An edge that connects two nodes.
 
+## Game
+Information related to the game state.
+
 # Files
 
 ## index.ts
